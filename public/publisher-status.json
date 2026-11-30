@@ -5,34 +5,30 @@
   "release_trigger": "manual_full_translation",
   "approved_remaining": 0,
   "verified_sources": 0,
-  "checked_at": "2026-11-26T07:17:58.069415+00:00",
+  "checked_at": "2026-11-30T07:38:18.300265+00:00",
   "status": "awaiting_deployment",
-  "id": "dyni-salmonella-proshlye-proby",
-  "question": "Сальмонелла в дынях: как результаты прошлых проб ускорили расследование",
-  "published": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/articles/2026-11-26-dyni-salmonella-proshlye-proby-rassledovanie/",
-  "source_doi": "10.15585/mmwr.mm7305a5",
-  "source_sha256": "9ba9c7b4b21d931188add160e6add37624c75bef6bcc35423fb7c4fe1cffd9d9",
-  "scope": "Полный перевод основной статьи на 2 журнальных страницах: все 4 абзаца расследования, блок краткого содержания из трёх вопросов и ответов, 1 рисунок с подписью, сведения об авторах и организациях, данные для переписки, заявление о конфликте интересов и обе сноски. Все 3 библиографические записи сохранены на языке оригинала. График воспроизведён без изменения данных; перевод надписей приведён под ним. Текст, PDF и рисунок получены из PubMed Central; текст сверен с журнальным PDF. Редакционные пояснения отделены от перевода.",
+  "id": "listeriya-yabloki-karamel",
+  "question": "Листерия и яблоки в карамели: почему отрицательные пробы не сняли подозрение",
+  "published": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/articles/2026-11-30-listeriya-yabloki-v-karameli-otritsatelnye-proby/",
+  "source_doi": "10.15585/mmwr.mm6803a5",
+  "source_sha256": "b71478cd112bebc32bf1ae2e8432d837133d724e71ff4325b3012259235f69d2",
+  "scope": "Полный перевод основной статьи на 2 журнальных страницах: все 7 абзацев расследования, сведения об авторах и организациях, данные для переписки и заявление о конфликте интересов. Все 3 библиографические записи сохранены на языке оригинала. В источнике нет отдельной аннотации, рисунков, таблиц и сносок. Текст подготовлен по HTML CDC и сверён с PDF издателя; адрес автора для переписки приведён по PDF. Подзаголовки добавлены для навигации; редакционные пояснения отделены от перевода.",
   "assets": [
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/dyni-salmonella-proshlye-proby/figure-1.jpg",
-      "sha256": "5f6288d764b122b423044c2236ec483c11bca57ea4d21d901991a1a2c66a0e0b"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/listeriya-yabloki-karamel/original.html",
+      "sha256": "0c2fb42393086d47bfffac17837ee2d71afe789491594171cdb036f45026e156"
     },
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/dyni-salmonella-proshlye-proby/original.html",
-      "sha256": "15f19c0b2784707ba5b01939598e2568ae9b5ccb709431b0eac736c26a015f7f"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/listeriya-yabloki-karamel/original.pdf",
+      "sha256": "b71478cd112bebc32bf1ae2e8432d837133d724e71ff4325b3012259235f69d2"
     },
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/dyni-salmonella-proshlye-proby/original.pdf",
-      "sha256": "9ba9c7b4b21d931188add160e6add37624c75bef6bcc35423fb7c4fe1cffd9d9"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/listeriya-yabloki-karamel/translation.html",
+      "sha256": "e887405a6229d27a3e993496c2bc4ca0f03359e6af7ed6a2a9badadcd431286b"
     },
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/dyni-salmonella-proshlye-proby/translation.html",
-      "sha256": "345d4f7fc7e6f5d1a591408c32601b5f92d777bd7b31b8a9e8c63d1e02a94f6f"
-    },
-    {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/dyni-salmonella-proshlye-proby/translation.pdf",
-      "sha256": "a426a82ab46012c5cc8af7e2eb8ea6980662839f3f5e9ce411e32d320ea89fc5"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/listeriya-yabloki-karamel/translation.pdf",
+      "sha256": "5bc3b056f37517ddbf7b5b8a47877d660f4c46c3825306eeb695bd8b32041735"
     }
   ]
 }
