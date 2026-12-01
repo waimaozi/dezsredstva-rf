@@ -118,6 +118,20 @@ article.section-shell { min-width: 0; }
 .prose-article .research-table th { min-width: 7rem; overflow-wrap: normal; word-break: normal; }
 .prose-article .research-table td { white-space: nowrap; }
 .prose-article .research-table h3 { font-weight: 600; line-height: 1.5; }
+.prose-article .restaurant-allergens th[scope="row"] { background: transparent; font-weight: 400; }
+.prose-article .restaurant-allergens .group-heading { background: #edf3ef; }
+.prose-article .restaurant-allergens .table-notes { font-size: .88em; }
+.prose-article .restaurant-allergens .table-notes p { margin: .2rem 0; }
+.prose-article .restaurant-allergens .references { overflow-wrap: anywhere; }
+.prose-article .restaurant-allergens .research-table { scroll-margin-top: 9rem; }
+.prose-article .restaurant-allergens .table-scroll-hint { display: none; }
+@media screen and (max-width: 640px) {
+  .prose-article .restaurant-allergens .table-scroll-hint { display: block; font-size: .85em; }
+}
+@media screen {
+  .prose-article .restaurant-allergens #T1 table { min-width: 36rem; }
+  .prose-article .restaurant-allergens #T1 th[scope="row"] { width: 46%; }
+}
 .prose-article .equation { display: flex; align-items: center; justify-content: safe center; gap: 2rem; margin: 2rem 0; max-width: 100%; overflow-x: auto; }
 .prose-article .equation > * { flex-shrink: 0; }
 .prose-article math { font-size: 1.15em; }

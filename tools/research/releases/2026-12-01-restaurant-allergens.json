@@ -1,0 +1,115 @@
+{
+  "status": "reviewed_for_manual_publication",
+  "publication_date": "2026-12-01",
+  "article": {
+    "id": "allergeny-restoran-obuchenie",
+    "slug": "2026-12-01-pishchevye-allergeny-v-restorane-obuchenie-i-sostav-blyud",
+    "title": "Сможет ли ресторан уточнить состав блюда для гостя с аллергией?",
+    "scope": "Полный перевод основной статьи CDC. Включены методика опроса, результаты, ограничения, краткое резюме, обе таблицы со всеми примечаниями и семь источников на языке оригинала.",
+    "doi": "10.15585/mmwr.mm6615a2",
+    "segments": 21,
+    "tables": 2,
+    "references": 7,
+    "authors": 8,
+    "source_sha256": "410456a0ea39c377aab90683b9bf56ee304b8b28e57b114a8f02290ac701599d"
+  },
+  "source": {
+    "doi": "10.15585/mmwr.mm6615a2",
+    "pmid": "28426639",
+    "pmcid": "PMC5687189",
+    "journal_pages": "404–407",
+    "source_date": "2017-04-21",
+    "html_url": "https://www.cdc.gov/mmwr/volumes/66/wr/mm6615a2.htm",
+    "pdf_url": "https://www.cdc.gov/mmwr/volumes/66/wr/pdfs/mm6615a2.pdf",
+    "sha256": "410456a0ea39c377aab90683b9bf56ee304b8b28e57b114a8f02290ac701599d",
+    "full_text_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5687189/fullTextXML",
+    "license": "Public domain. Confirmed in the article's own permissions and the MMWR reuse terms.",
+    "license_url": "https://www.cdc.gov/mmwr/about.html",
+    "status_check": "No correction or retraction relationship in the PubMed record or update in Crossref at release.",
+    "rights_note": "Free original, source, authors, publication date, translation/adaptation and nonendorsement are identified. The original journal PDF is byte-for-byte unchanged."
+  },
+  "selection": {
+    "reader": "Food-safety and quality managers at restaurants and central kitchens, kitchen managers and food service trainers.",
+    "question": "Can employees check a specific menu item’s ingredients, and which topics did staff report covering in training?",
+    "limits": "Historical survey, 278 restaurants in six U.S. sites, 32.6% participation. Training and restaurant practices were self-reported. Only respondents reporting training were asked about its content. No causal impact of training measured. Historical U.S. allergen list is dated and distinguished from the 2023 addition of sesame.",
+    "historical_context": "https://www.govinfo.gov/content/pkg/PLAW-117publ11/pdf/PLAW-117publ11.pdf"
+  },
+  "review": {
+    "narrative_segments": 21,
+    "main_paragraphs": 12,
+    "summary_questions": 3,
+    "tables": [
+      {
+        "table": 1,
+        "rows": 13,
+        "numeric_cells": 27,
+        "source_footnotes": 3
+      },
+      {
+        "table": 2,
+        "rows": 22,
+        "numeric_cells": 16,
+        "source_footnotes": 1
+      }
+    ],
+    "references": 7,
+    "affiliations": 7,
+    "authors": 8,
+    "russian_pdf_pages": 8,
+    "pdf_match_units": 127,
+    "original_pdf_bytes_unchanged": true,
+    "pdf_visual_review": "Russian print pages and the original four-page journal article inspected. Both translation tables are legible and include the source and editorial notes.",
+    "rounding_notes": "Both source tables transcribed exactly. Separately marked editorial notes give ordinary rounding for 2 of 211 (0.9% vs printed 1.0%) and 188 of 214 (87.9% vs printed 87.8%).",
+    "independent_specialist_review": false,
+    "typesafe": {
+      "model": "jev-1.13.0",
+      "usage": {
+        "input_tokens": 3067,
+        "output_tokens": 212
+      },
+      "decisions": {
+        "training_denominator": "faithful",
+        "sampling": "faithful",
+        "food_scope": "faithful",
+        "evidence": "faithful",
+        "control": "changed"
+      },
+      "scope": "Advisory source-qualification checks and a known incorrect control. Reviewed against the source; no automatic publication decisions."
+    },
+    "browser_widths": [
+      320,
+      390,
+      1280
+    ],
+    "offline_html_files": 2,
+    "node_tests": 8,
+    "python_tests": 34,
+    "discovery": {
+      "articlePages": 225,
+      "reviewPages": 4,
+      "tagPages": 499,
+      "translations": 36,
+      "sitemapUrls": 233,
+      "noindexUrlsInSitemap": 0,
+      "emptyTagPages": 0
+    }
+  },
+  "assets": [
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/original.html",
+      "sha256": "1f8b2e55d96bda13d5d2b7d8e3b7253430f210e6cfec2c28d28664844d65b242"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/original.pdf",
+      "sha256": "410456a0ea39c377aab90683b9bf56ee304b8b28e57b114a8f02290ac701599d"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/translation.html",
+      "sha256": "875b68851e5cae9861d277670eb65b346afc202156e53a676cfa5b1880b2466a"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/translation.pdf",
+      "sha256": "72eb3cf7f89328c9b6464fc7618b059af079be342f208193c671516a2475f23e"
+    }
+  ]
+}
