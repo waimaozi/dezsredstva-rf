@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>‘Best Practice’ Example: Root Cause Analysis</title><style>:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f8f6f3; color: #26392f; font: 17px/1.8 "Segoe UI", "DejaVu Sans", sans-serif; }
+main { max-width: 900px; margin: auto; padding: 60px 40px; }
+h1 { font: 600 clamp(2rem, 5vw, 3.1rem)/1.16 "Segoe UI", sans-serif; letter-spacing: -.035em; }
+h2 { margin-top: 2.1rem; font-size: 1.4rem; line-height: 1.35; color: #213228; }
+p { margin: 1.1rem 0; }
+a { color: #3d6655; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.eyebrow { color: #70614e; text-transform: uppercase; font-size: .76rem; letter-spacing: .12em; }
+.lead { font-size: 1.35rem; }
+li { margin: .8rem 0; }
+article { border-top: 1px solid #d7d5cd; padding-top: 2rem; margin-top: 4rem; }
+.translation-source { background: #edf3ef; padding: 1.2rem 1.5rem; border: 1px solid #c9d7d1; border-radius: .8rem; font-size: .86rem; }
+.translation-source p { margin: .6rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+.editor-note { border-left: 4px solid #8a7051; background: #f0e9df; padding: 1.1rem 1.3rem; margin: 1.6rem 0; border-radius: 0 .8rem .8rem 0; }
+.note, .omission { font-size: .87rem; color: #57645d; }
+.omission { font-style: italic; }
+figure { margin: 2rem 0; }
+img { max-width: 100%; height: auto; }
+figcaption { font-size: .82rem; line-height: 1.6; }
+footer { border-top: 1px solid #d7d5cd; font-size: .82rem; margin-top: 3rem; padding-top: 1rem; }
+@media (max-width: 600px) {
+  main { padding: 28px 20px; }
+  body { font-size: 16px; }
+  .translation-source { padding: 1rem; }
+}
+@media print {
+  @page { size: A4; margin: 17mm 16mm 19mm; }
+  body { background: white; color: #152018; font-size: 10.2pt; line-height: 1.5; }
+  main { padding: 0; max-width: none; }
+  h1 { font-size: 25pt; }
+  h2 { font-size: 15pt; break-after: avoid; margin-top: 18pt; }
+  article { break-before: page; margin: 0; padding: 0; border: 0; }
+  .translation-source { font-size: 8.3pt; line-height: 1.45; }
+  .editor-note { padding: 10pt 12pt; }
+  .translation-source, .editor-note, figure { break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  .back { display: none; }
+  a { color: inherit; }
+}
+
+.label-rca .rca-questions { list-style: decimal; padding-inline-start: 1.7em; }
+.label-rca .rca-questions > li { padding-inline-start: .35em; margin: 1em 0; }
+.label-rca .rca-questions > li::marker { color: #456350; font-weight: 600; }
+.label-rca .rca-questions p { margin: .2em 0 0; }
+.label-rca .rca-causes { list-style: disc; padding-inline-start: 1.5em; }
+.label-rca .rca-actions ul { list-style: disc; padding-inline-start: 1.5em; }
+.label-rca .rca-causes li, .label-rca .rca-actions li { margin: .4em 0; }
+.label-rca .rca-actions h4 { font-weight: 650; margin: 1.1em 0 .3em; }
+.label-rca h3 { font-size: 1.18em; font-weight: 650; margin: 1.6em 0 .5em; }
+.label-rca [id] { scroll-margin-top: 9.5rem; }
+.rights {font-size:.84em;line-height:1.5}.source-text h1,.source-text h2 {margin-top:1.4rem}
+@media print {
+ main>h1{font-size:23pt;line-height:1.13;margin:8pt 0}
+ .eyebrow{margin:0 0 5pt}.translation-source{font-size:9pt;padding:6pt 10pt}
+ .translation-source p,.editor-note p{margin:4pt 0}.editor-note{font-size:9.3pt;margin:11pt 0;padding:6pt 10pt}
+ .source-text p{margin:7pt 0}.source-text h2{font-size:14pt;margin:11pt 0 5pt}
+ .label-rca .rca-analysis,.label-rca .rca-findings{break-before:page}
+ .label-rca h3{break-after:avoid;font-size:14pt;margin:8pt 0 5pt}
+ .label-rca .rca-actions h4{font-size:10.3pt;margin:7pt 0 1pt;break-after:avoid}
+ .label-rca .rca-questions > li{break-inside:avoid;margin:16pt 0}
+ .label-rca .rca-questions p{margin:3pt 0}.label-rca .rca-causes,.label-rca .rca-actions ul{margin:4pt 0;padding-left:16pt}
+ .label-rca .rca-causes li,.label-rca .rca-actions li{margin:3pt 0;line-height:1.35;break-inside:avoid}
+ .rights{font-size:8.6pt;margin-top:9pt;padding-top:5pt}.rights p{margin:3pt 0}.related-reading{display:none}
+}
+</style></head><body><main><div class="label-rca"><section class="source-text" id="perevod" aria-label="Full text of the FSA worked example"><h1 data-source-segment="title">‘Best Practice’ Example: Root Cause Analysis</h1><p data-source-segment="scenario">Scenario: A N Other &amp; Co. produces a variety of baked products for sale in several convenience store franchises across the nation.</p><p data-source-segment="mixup">An operator should have weighed out a quantity of chopped coconut on their Coconut Sponge Cake production line, but mistakenly used chopped almonds in the mixture instead. As almond is an allergen and was not listed in the cakes ingredients, this resulted in a batch of the unsafe cake product being placed on the market.</p><p data-source-segment="notification">A possible health risk to consumers with an allergy or intolerance to almond and other nuts was identified and A N Other &amp; Co. issued a product recall. The business also contacted relevant allergy support organisations (who tell their members about the recall) and issued a point-of-sale notice to its customers. These notices explained why the batch of Coconut Sponge Cake was being recalled and what to do if the product had been bought.</p><p data-source-segment="purpose">A N Other &amp; Co. conducted a root cause analysis (RCA) to establish the initial cause(s) of the food incident and identify actions they could take to ensure the issue did not reoccur in the future.</p><p data-source-segment="bridge">The following summarises the RCA undertaken:</p><section class="rca-analysis" id="voprosy"><h3>How the error was investigated</h3><ol class="rca-questions"><li><strong data-source-segment="q1">WHY did the operator make the error?</strong><p data-source-segment="a1">Operator was unfamiliar with the complete production procedure.</p></li><li><strong data-source-segment="q2">WHY was the operator unfamiliar with the procedure?</strong><p data-source-segment="a2">Operator was trained, but no supervision or sign off had occurred to determine whether the training received was satisfactory.</p></li><li><strong data-source-segment="q3">WHY was the training provided not satisfactory?</strong><p data-source-segment="a3">Operator’s understanding of the process or the implications of diverting from the established procedure was not confirmed / signed off.</p></li><li><strong data-source-segment="q4">WHY did this lead to the incorrect use of almonds instead of coconut in the product?</strong><p data-source-segment="a4">Operator was unable to distinguish between the coconut and almonds, as both ingredients were chopped, looked identical and were not labelled.</p></li><li><strong data-source-segment="q5">WHY were the different ingredients not labelled?</strong><p data-source-segment="a5">Labels were removed during last clean and not replaced.</p></li><li><strong data-source-segment="q6">WHY were the ingredient labels removed and not replaced?</strong><p data-source-segment="a6">Cleaning staff didn&#x27;t consider potential for error and damaged / missing labels not checked as this isn’t included in anyone&#x27;s duties.</p></li></ol></section><section class="rca-findings" id="mery"><h3 data-source-segment="causes">Root causes</h3><ul class="rca-causes"><li data-source-segment="root1">Operator’s understanding of correct procedures had not been determined and the effectiveness of the training provided to new staff was not assessed.</li><li data-source-segment="root2">Procedure to ensure accurate, identifiable labelling of different ingredients had not been established and the incorrect use of ingredient was missed during the manufacturing process.</li></ul><div class="rca-actions"><h3 data-source-segment="actions">Corrective actions</h3><h4>Training and assessment</h4><ul><li data-source-segment="action1">Redesign training - use worksheet questions, emphasise correct procedures and include allergy awareness.</li><li data-source-segment="action2">Assessment of trainees’ understanding to be undertaken by qualified personnel (e.g. line or production manager) and countersigned document retained in records.</li><li data-source-segment="action3">Include examples of correctly completed, annotated worksheet in work instructions (copies of which to made available in production areas).</li><li data-source-segment="action4">Leaflets with allergy information to be made available to all staff and visitors.</li></ul><h4>Ingredient storage and mixing</h4><ul><li data-source-segment="action5">Re-design storage area to ensure ingredients housed in dedicated locations.</li><li data-source-segment="action6">If practical, replace ingredient labels with ones that cannot be removed.</li><li data-source-segment="action7">Update procedure: crosscheck information at the beginning of ingredient mixing (mixing sheet, materials, packaging labelling matches the physical stock) and introduce sign off/supervision step.</li></ul><h4>Line checks after cleaning</h4><ul><li data-source-segment="action8">Include label check in post-cleaning line checks.</li><li data-source-segment="action9">Ensure cleaning staff are trained and fully understand the need to return labelled equipment in a fully operational state.</li><li data-source-segment="action10">Ensure an individual (e.g. production manager) is authorised and responsible for post-cleaning line sign off.</li></ul></div></section></section><footer class="rights">Source: Food Standards Agency. <a href="https://assets.publishing.service.gov.uk/media/69fc562881a251700a20b1fa/root-cause-analysis-best-practice-example-final.pdf">Original PDF</a> · <a href="https://www.gov.uk/guidance/food-incidents-product-withdrawals-and-recalls#undertaking-root-cause-analysis-rca">FSA guidance</a>. © Crown copyright. <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Contains public sector information licensed under the Open Government Licence v3.0.</a> Text transcribed from the four-page PDF. The diagrams are set out as ordered questions, two root causes and three groups of actions. Navigation headings have been added.</footer></div></main></body></html>

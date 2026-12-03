@@ -4,31 +4,31 @@
   "mode": "reviewed_research",
   "approved_remaining": 0,
   "verified_sources": 0,
-  "checked_at": "2026-12-01T09:03:13.239146+00:00",
+  "checked_at": "2026-12-03T08:59:51.715107+00:00",
   "status": "awaiting_deployment",
   "release_trigger": "manual_full_translation",
-  "id": "allergeny-restoran-obuchenie",
-  "question": "Сможет ли ресторан уточнить состав блюда для гостя с аллергией?",
-  "published": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/articles/2026-12-01-pishchevye-allergeny-v-restorane-obuchenie-i-sostav-blyud/",
-  "source_doi": "10.15585/mmwr.mm6615a2",
-  "source_sha256": "410456a0ea39c377aab90683b9bf56ee304b8b28e57b114a8f02290ac701599d",
-  "scope": "Полный перевод основной статьи CDC. Включены методика опроса, результаты, ограничения, краткое резюме, обе таблицы со всеми примечаниями и семь источников на языке оригинала.",
+  "id": "mindal-kokos-proverka-etiketok",
+  "question": "Почему в кокосовый бисквит попал миндаль",
+  "published": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/articles/2026-12-03-mindal-v-kokosovom-biskvite-markirovka-posle-uborki/",
+  "source_url": "https://assets.publishing.service.gov.uk/media/69fc562881a251700a20b1fa/root-cause-analysis-best-practice-example-final.pdf",
+  "source_sha256": "79c228c46108a2ecdbacc491305e157e827c6360c739f138d50d8e11374bdb20",
+  "scope": "Полный перевод четырёхстраничного учебного примера. Включены описание ситуации, шесть вопросов с ответами, две первопричины и десять корректирующих действий. Последовательность схем передана списками.",
   "assets": [
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/original.html",
-      "sha256": "1f8b2e55d96bda13d5d2b7d8e3b7253430f210e6cfec2c28d28664844d65b242"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/original.html",
+      "sha256": "e11e3b9e01fef90e851fdde03f0d10017ae425ef13b1d419edb0462cd1493acc"
     },
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/original.pdf",
-      "sha256": "410456a0ea39c377aab90683b9bf56ee304b8b28e57b114a8f02290ac701599d"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/original.pdf",
+      "sha256": "79c228c46108a2ecdbacc491305e157e827c6360c739f138d50d8e11374bdb20"
     },
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/translation.html",
-      "sha256": "875b68851e5cae9861d277670eb65b346afc202156e53a676cfa5b1880b2466a"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/translation.html",
+      "sha256": "25c39e7601b7d0f9dfc7efec3c468a5824448e38988dc5c8868a4c6207679a25"
     },
     {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/allergeny-restoran-obuchenie/translation.pdf",
-      "sha256": "72eb3cf7f89328c9b6464fc7618b059af079be342f208193c671516a2475f23e"
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/translation.pdf",
+      "sha256": "12225fcb0eeb6fd9ec897af77339f154854f7cc13b17a7f95ff2aab12f38e4a6"
     }
   ]
 }
