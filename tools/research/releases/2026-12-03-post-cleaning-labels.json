@@ -1,0 +1,94 @@
+{
+  "status": "reviewed_for_manual_publication",
+  "publication_date": "2026-12-03",
+  "article": {
+    "slug": "2026-12-03-mindal-v-kokosovom-biskvite-markirovka-posle-uborki",
+    "id": "mindal-kokos-proverka-etiketok",
+    "title": "Почему в кокосовый бисквит попал миндаль",
+    "source_url": "https://assets.publishing.service.gov.uk/media/69fc562881a251700a20b1fa/root-cause-analysis-best-practice-example-final.pdf",
+    "scope": "Полный перевод четырёхстраничного учебного примера. Включены описание ситуации, шесть вопросов с ответами, две первопричины и десять корректирующих действий. Последовательность схем передана списками.",
+    "source_sha256": "79c228c46108a2ecdbacc491305e157e827c6360c739f138d50d8e11374bdb20",
+    "segments": 32
+  },
+  "source": {
+    "author": "Food Standards Agency",
+    "title": "‘Best Practice’ Example: Root Cause Analysis",
+    "publisher_pdf": "https://assets.publishing.service.gov.uk/media/69fc562881a251700a20b1fa/root-cause-analysis-best-practice-example-final.pdf",
+    "publisher_guidance": "https://www.gov.uk/guidance/food-incidents-product-withdrawals-and-recalls#undertaking-root-cause-analysis-rca",
+    "publication_date": null,
+    "date_note": "No issue/publication date printed in the attachment. The PDF metadata show creation 2019-06-11 and modification 2020-08-25. Neither is asserted as the original publication date.",
+    "license": "© Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.",
+    "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "rights_verified": "The current FSA guidance links this exact attachment and declares OGL v3.0 except where otherwise stated. The attachment contains no contrary notice. The translated scheme and offline transcription use the original sequence without agency branding."
+  },
+  "selection": {
+    "reader": "Quality and HACCP teams, bakery shift supervisors and post-cleaning line release staff.",
+    "question": "How do you detect missing ingredient labels after cleaning and verify the raw materials before mixing?",
+    "limits": "This is a worked training scenario using a fictitious company, not a documented commercial product recall. It names two root causes and ten proposed corrective actions. The publisher does not report that these actions were implemented or measured."
+  },
+  "review": {
+    "source_pages": 4,
+    "translated_units": 32,
+    "qa_pairs": 6,
+    "root_causes": 2,
+    "action_groups": [
+      4,
+      3,
+      3
+    ],
+    "source_pdf_unchanged": true,
+    "coverage": "All source text checked against an independent Poppler extraction and all translation units checked on the page, offline HTML and three-page Russian PDF.",
+    "presentation": "The sequence of the source diagrams and the three action groups are retained as accessible lists. All four original pages and all three Russian pages inspected visually.",
+    "independent_specialist_review": false,
+    "typesafe": {
+      "mode": "Additional bounded bilingual review of four source qualifications and an incorrect control.",
+      "answers": {
+        "a2": "preserved",
+        "a6": "preserved",
+        "action6": "changed",
+        "action10": "preserved",
+        "negative_control": "changed"
+      },
+      "model": "jev-1.13.0",
+      "usage": {
+        "input_tokens": 1419,
+        "output_tokens": 205
+      },
+      "editorial_resolution": "Compared each pair with the publisher PDF. On action 6 the model flagged a change: the English starts 'If practical' and Russian explicitly says 'Если это практически осуществимо'. Both condition the same measure. The deliberately unconditional control was correctly identified. No legislation, guarantee or universal requirement is asserted."
+    },
+    "browser_widths": [
+      320,
+      390,
+      1280
+    ],
+    "node_tests": 8,
+    "python_tests": 34,
+    "discovery": {
+      "articlePages": 226,
+      "reviewPages": 4,
+      "tagPages": 501,
+      "translations": 37,
+      "sitemapUrls": 234,
+      "noindexUrlsInSitemap": 0,
+      "emptyTagPages": 0
+    }
+  },
+  "assets": [
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/original.html",
+      "sha256": "e11e3b9e01fef90e851fdde03f0d10017ae425ef13b1d419edb0462cd1493acc"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/original.pdf",
+      "sha256": "79c228c46108a2ecdbacc491305e157e827c6360c739f138d50d8e11374bdb20"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/translation.html",
+      "sha256": "25c39e7601b7d0f9dfc7efec3c468a5824448e38988dc5c8868a4c6207679a25"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/mindal-kokos-proverka-etiketok/translation.pdf",
+      "sha256": "12225fcb0eeb6fd9ec897af77339f154854f7cc13b17a7f95ff2aab12f38e4a6"
+    }
+  ]
+}

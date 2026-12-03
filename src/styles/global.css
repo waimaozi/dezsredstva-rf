@@ -118,6 +118,16 @@ article.section-shell { min-width: 0; }
 .prose-article .research-table th { min-width: 7rem; overflow-wrap: normal; word-break: normal; }
 .prose-article .research-table td { white-space: nowrap; }
 .prose-article .research-table h3 { font-weight: 600; line-height: 1.5; }
+.label-rca .rca-questions { list-style: decimal; padding-inline-start: 1.7em; }
+.label-rca .rca-questions > li { padding-inline-start: .35em; margin: 1em 0; }
+.label-rca .rca-questions > li::marker { color: #456350; font-weight: 600; }
+.label-rca .rca-questions p { margin: .2em 0 0; }
+.label-rca .rca-causes { list-style: disc; padding-inline-start: 1.5em; }
+.label-rca .rca-actions ul { list-style: disc; padding-inline-start: 1.5em; }
+.label-rca .rca-causes li, .label-rca .rca-actions li { margin: .4em 0; }
+.label-rca .rca-actions h4 { font-weight: 650; margin: 1.1em 0 .3em; }
+.label-rca h3 { font-size: 1.18em; font-weight: 650; margin: 1.6em 0 .5em; }
+.label-rca [id] { scroll-margin-top: 9.5rem; }
 .prose-article .restaurant-allergens th[scope="row"] { background: transparent; font-weight: 400; }
 .prose-article .restaurant-allergens .group-heading { background: #edf3ef; }
 .prose-article .restaurant-allergens .table-notes { font-size: .88em; }
