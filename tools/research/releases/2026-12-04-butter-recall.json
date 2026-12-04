@@ -1,0 +1,120 @@
+{
+  "status": "reviewed_for_manual_publication",
+  "publication_date": "2026-12-04",
+  "article": {
+    "slug": "2026-12-04-otzyv-slivochnogo-masla-vozmozhnyy-metall",
+    "id": "slivochnoe-maslo-otzyv-metall",
+    "title": "Как отзывали сливочное масло после сообщения о кусочке металла",
+    "source_url": "https://www.foodstandards.gov.scot/sites/default/files/migration/downloads/FSA_FSS_Report_-_Efficacy_of_withdrawals_and_recalls_evaluation.pdf#page=74",
+    "report_doi": "10.46756/sci.fsa.ogu784",
+    "scope": "Полный перевод первого случая из раздела 9 отчёта, страницы 74–76. Включены вводный абзац раздела и все шесть рекомендаций. Английский PDF для скачивания содержит выдержку из отчёта с исходной нумерацией страниц.",
+    "source_sha256": "6d57f8301b41fd6127754b9b2227e5b6014e18119fe5ff3331592177d72bf9be",
+    "extract_sha256": "571abe110691235647f449fc6334d20b805cbcd16587871c5fe95a5c07b11cc3",
+    "segments": 25
+  },
+  "source": {
+    "author": "RSM Consulting UK LLP",
+    "report": "Final report for the efficacy of withdrawals and recalls evaluation",
+    "case": "Case study 1: Physical contamination of butter",
+    "commissioned_by": [
+      "Food Standards Agency",
+      "Food Standards Scotland"
+    ],
+    "report_date": "August 2022",
+    "publication_date": "2023-03-23",
+    "report_doi": "10.46756/sci.fsa.ogu784",
+    "original_report": "https://www.foodstandards.gov.scot/sites/default/files/migration/downloads/FSA_FSS_Report_-_Efficacy_of_withdrawals_and_recalls_evaluation.pdf#page=74",
+    "other_publisher_edition": "https://science.food.gov.uk/article/157702.pdf",
+    "pages": [
+      74,
+      75,
+      76
+    ],
+    "license": "© Crown copyright 2022. Contains public sector information licensed under the Open Government Licence v3.0.",
+    "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "rights_verified": "The license is printed on page 147 of the official report. No separate rights statement, third-party illustrations or logos appear in this case."
+  },
+  "selection": {
+    "reader": "Food-production quality managers, HACCP teams and staff coordinating recalls with retailers and distributors.",
+    "question": "Can the recall team reach every recipient of a shipment and answer consumers outside office hours?",
+    "application": "The editorial question asks the team to test its emergency contacts against a real shipment.",
+    "limits": "Anonymised account of one UK dairy. Damage to a butter trolley was identified as the likely source. Retailer notification took over 24 hours. The elapsed time for the overall recall is not reported. Fortnightly checks were this operator’s response."
+  },
+  "review": {
+    "source_pages": [
+      74,
+      75,
+      76
+    ],
+    "translated_units": 25,
+    "recommendations": 6,
+    "coverage": "Includes the chapter introduction, all of the first case and its six recommendations. The editorial question and attribution are identified separately.",
+    "english_pdf": "Three-page publisher extract. The start of the following case on page 76 is replaced by source and license information. Original page numbering is preserved.",
+    "publisher_text_and_rendering": "The English transcription and retained PDF text were checked against an independent Poppler extraction. The same claims were checked in the other official edition. Compared rendered pages 74–75 and the retained case area on page 76.",
+    "presentation": "Inspected the three-page Russian PDF, English excerpt and mobile layouts. Both offline HTML files are self-contained.",
+    "independent_specialist_review": false,
+    "qualification_review": {
+      "model": "jev-1.13.0",
+      "usage": {
+        "input_tokens": 2741,
+        "output_tokens": 214
+      },
+      "answers": {
+        "recall": "preserved",
+        "retail": "preserved",
+        "equipment": "preserved",
+        "decision": "preserved",
+        "negative_control": "changed"
+      },
+      "review": "Bounded additional bilingual checks. Compared trolley attribution, communication timing, voluntary decision, and equipment checks with both report editions. Reviewed all results and the intentionally incorrect control."
+    },
+    "translated_pdf_pages": [
+      {
+        "page": 1,
+        "words": 323
+      },
+      {
+        "page": 2,
+        "words": 264
+      },
+      {
+        "page": 3,
+        "words": 331
+      }
+    ],
+    "browser_widths": [
+      320,
+      390,
+      1280
+    ],
+    "node_tests": 8,
+    "python_tests": 34,
+    "discovery": {
+      "articlePages": 227,
+      "reviewPages": 4,
+      "tagPages": 504,
+      "translations": 38,
+      "sitemapUrls": 235,
+      "noindexUrlsInSitemap": 0,
+      "emptyTagPages": 0
+    }
+  },
+  "assets": [
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/original.html",
+      "sha256": "4fd624b6954a9d4e70fa57a29c633ca525434b4fbadfde39ba54b0d8577ef5c7"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/original.pdf",
+      "sha256": "571abe110691235647f449fc6334d20b805cbcd16587871c5fe95a5c07b11cc3"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/translation.html",
+      "sha256": "61977d487a333b1a20f9b11c6a1bd455b1217c9ad4a839ecf610b5369dc33f76"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/translation.pdf",
+      "sha256": "e6c8a2cbac07190a95d7678d7bc5e437e98defd8cb1c1f7eb120749b40affab8"
+    }
+  ]
+}
