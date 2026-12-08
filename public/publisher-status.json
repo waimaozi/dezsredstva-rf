@@ -1,34 +1,10 @@
 {
+  "checked_at": "2026-12-08T06:00:06.228877+00:00",
   "cadence": "weekly",
   "schedule": "Tuesday 09:00 Europe/Moscow",
   "mode": "reviewed_research",
+  "published": null,
+  "status": "needs_translation",
   "approved_remaining": 0,
-  "verified_sources": 0,
-  "checked_at": "2026-12-04T07:40:32.295101+00:00",
-  "status": "awaiting_deployment",
-  "release_trigger": "manual_full_translation",
-  "id": "slivochnoe-maslo-otzyv-metall",
-  "question": "Как отзывали сливочное масло после сообщения о кусочке металла",
-  "published": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/articles/2026-12-04-otzyv-slivochnogo-masla-vozmozhnyy-metall/",
-  "source_url": "https://www.foodstandards.gov.scot/sites/default/files/migration/downloads/FSA_FSS_Report_-_Efficacy_of_withdrawals_and_recalls_evaluation.pdf#page=74",
-  "source_sha256": "6d57f8301b41fd6127754b9b2227e5b6014e18119fe5ff3331592177d72bf9be",
-  "scope": "Полный перевод первого случая из раздела 9 отчёта, страницы 74–76. Включены вводный абзац раздела и все шесть рекомендаций. Английский PDF для скачивания содержит выдержку из отчёта с исходной нумерацией страниц.",
-  "assets": [
-    {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/original.html",
-      "sha256": "4fd624b6954a9d4e70fa57a29c633ca525434b4fbadfde39ba54b0d8577ef5c7"
-    },
-    {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/original.pdf",
-      "sha256": "571abe110691235647f449fc6334d20b805cbcd16587871c5fe95a5c07b11cc3"
-    },
-    {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/translation.html",
-      "sha256": "61977d487a333b1a20f9b11c6a1bd455b1217c9ad4a839ecf610b5369dc33f76"
-    },
-    {
-      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/slivochnoe-maslo-otzyv-metall/translation.pdf",
-      "sha256": "e6c8a2cbac07190a95d7678d7bc5e437e98defd8cb1c1f7eb120749b40affab8"
-    }
-  ]
+  "verified_sources": 0
 }
