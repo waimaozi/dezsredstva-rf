@@ -1,0 +1,115 @@
+{
+  "status": "reviewed_for_manual_publication",
+  "publication_date": "2026-12-10",
+  "article": {
+    "slug": "2026-12-10-hleb-s-kunzhutom-otzyv-iz-za-markirovki",
+    "id": "hleb-kunzhut-spisok-ingredientov",
+    "title": "Почему пекарня отозвала хлеб, хотя на упаковке был указан кунжут?",
+    "source_url": "https://www.foodstandards.gov.scot/sites/default/files/migration/downloads/FSA_FSS_Report_-_Efficacy_of_withdrawals_and_recalls_evaluation.pdf#page=81",
+    "report_doi": "10.46756/sci.fsa.ogu784",
+    "scope": "Полный перевод пятого случая из раздела 9 отчёта, страницы 81–82. Включены обе рекомендации для небольших предприятий. Английский PDF содержит этот случай с исходной нумерацией страниц.",
+    "source_sha256": "6d57f8301b41fd6127754b9b2227e5b6014e18119fe5ff3331592177d72bf9be",
+    "extract_sha256": "4d6eaec232c991af7f4c9f5fe46e2c7e541a74780b4e28c1134f24aa6b2dbc65",
+    "segments": 18
+  },
+  "source": {
+    "author": "RSM Consulting UK LLP",
+    "report": "Final report for the efficacy of withdrawals and recalls evaluation",
+    "case": "Case study 5: Incorrect allergen labelling on bread",
+    "commissioned_by": [
+      "Food Standards Agency",
+      "Food Standards Scotland"
+    ],
+    "report_date": "August 2022",
+    "publication_date": "2023-03-23",
+    "report_doi": "10.46756/sci.fsa.ogu784",
+    "original_report": "https://www.foodstandards.gov.scot/sites/default/files/migration/downloads/FSA_FSS_Report_-_Efficacy_of_withdrawals_and_recalls_evaluation.pdf#page=81",
+    "other_publisher_edition": "https://science.food.gov.uk/article/157702.pdf",
+    "pages": [
+      81,
+      82
+    ],
+    "license": "© Crown copyright 2022. Contains public sector information licensed under the Open Government Licence v3.0.",
+    "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "rights_verified": "The licence is printed on report page 147. These two pages contain no separate rights statement, third-party illustrations or logos."
+  },
+  "selection": {
+    "reader": "Bakery quality managers, HACCP teams and staff approving ingredients lists on prepacked food.",
+    "question": "Can a customer find every allergen in the recipe by reading the ingredients list on a finished pack?",
+    "application": "The editorial discussion question compares the recipe and ingredients list for one product.",
+    "limits": "Anonymised UK recall. Slightly more than 100 loaves were on supermarket shelves when the recall began. The report records no consumer reports of ill effects and gives no total number of loaves returned."
+  },
+  "review": {
+    "source_pages": [
+      81,
+      82
+    ],
+    "translated_units": 18,
+    "recommendations": 2,
+    "coverage": "All of the fifth case, including both recommendations. The practical question is explicitly attributed to the editors.",
+    "english_pdf": "Original layout and printed page numbers retained. The start of case six on page 82 is replaced by a source and rights notice.",
+    "verification": "Compared all 18 English units with separate text extractions from both official editions and the local English excerpt. Checked every Russian unit in the article, offline HTML and PDF. Compared the protected case areas pixelwise with the source.",
+    "presentation": "Inspected both English and both Russian PDF pages and the mobile article. The English and Russian HTML downloads are self-contained.",
+    "independent_specialist_review": false,
+    "qualification_review": {
+      "model": "jev-1.13.0",
+      "usage": {
+        "input_tokens": 2720,
+        "output_tokens": 247
+      },
+      "answers": {
+        "recall": "preserved",
+        "on_shelves": "preserved",
+        "changes": "preserved",
+        "decision": "preserved",
+        "rec2": "preserved",
+        "negative_control": "changed"
+      },
+      "review": "Bounded additional bilingual checks. Compared labelling, UK context, stock at recall onset and reported health effects, corrective actions, discontinuation and proposed training with the report. Reviewed all results and the intentionally incorrect control."
+    },
+    "translated_pdf_pages": [
+      {
+        "page": 1,
+        "words": 280
+      },
+      {
+        "page": 2,
+        "words": 381
+      }
+    ],
+    "browser_widths": [
+      320,
+      390,
+      1280
+    ],
+    "node_tests": 8,
+    "python_tests": 34,
+    "discovery": {
+      "articlePages": 228,
+      "reviewPages": 4,
+      "tagPages": 505,
+      "translations": 39,
+      "sitemapUrls": 236,
+      "noindexUrlsInSitemap": 0,
+      "emptyTagPages": 0
+    }
+  },
+  "assets": [
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/original.html",
+      "sha256": "ce1f55f285e26838140506a37bf5c6c19a0139e7527217af939db4581deab942"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/original.pdf",
+      "sha256": "4d6eaec232c991af7f4c9f5fe46e2c7e541a74780b4e28c1134f24aa6b2dbc65"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/translation.html",
+      "sha256": "dc247233cbcf627d7c18425efda51973f0a6affeea6e5b7fdb02532ab238e397"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/translation.pdf",
+      "sha256": "81d3a4f22404675e18a62f730ce055b562be12511362240fc9a6ae7acb903364"
+    }
+  ]
+}

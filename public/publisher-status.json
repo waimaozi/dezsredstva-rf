@@ -1,10 +1,34 @@
 {
-  "checked_at": "2026-12-08T06:00:06.228877+00:00",
   "cadence": "weekly",
   "schedule": "Tuesday 09:00 Europe/Moscow",
   "mode": "reviewed_research",
-  "published": null,
-  "status": "needs_translation",
   "approved_remaining": 0,
-  "verified_sources": 0
+  "verified_sources": 0,
+  "checked_at": "2026-12-10T06:03:37.825321+00:00",
+  "status": "awaiting_deployment",
+  "release_trigger": "manual_full_translation",
+  "id": "hleb-kunzhut-spisok-ingredientov",
+  "question": "Почему пекарня отозвала хлеб, хотя на упаковке был указан кунжут?",
+  "published": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/articles/2026-12-10-hleb-s-kunzhutom-otzyv-iz-za-markirovki/",
+  "source_url": "https://www.foodstandards.gov.scot/sites/default/files/migration/downloads/FSA_FSS_Report_-_Efficacy_of_withdrawals_and_recalls_evaluation.pdf#page=81",
+  "source_sha256": "6d57f8301b41fd6127754b9b2227e5b6014e18119fe5ff3331592177d72bf9be",
+  "scope": "Полный перевод пятого случая из раздела 9 отчёта, страницы 81–82. Включены обе рекомендации для небольших предприятий. Английский PDF содержит этот случай с исходной нумерацией страниц.",
+  "assets": [
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/original.html",
+      "sha256": "ce1f55f285e26838140506a37bf5c6c19a0139e7527217af939db4581deab942"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/original.pdf",
+      "sha256": "4d6eaec232c991af7f4c9f5fe46e2c7e541a74780b4e28c1134f24aa6b2dbc65"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/translation.html",
+      "sha256": "dc247233cbcf627d7c18425efda51973f0a6affeea6e5b7fdb02532ab238e397"
+    },
+    {
+      "url": "https://xn--80adfaeaaojaaa6d2bcpdslq7b4d3f.xn--p1ai/downloads/research/hleb-kunzhut-spisok-ingredientov/translation.pdf",
+      "sha256": "81d3a4f22404675e18a62f730ce055b562be12511362240fc9a6ae7acb903364"
+    }
+  ]
 }
